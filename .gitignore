@@ -41,3 +41,4 @@ dist-ssr
 *.sw?
 README-template.md
 src/design/
+temp.html

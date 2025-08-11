@@ -3,15 +3,13 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Frontend mentor - NFT preview card component solution"
+		/>
 		<!-- displays site properly based on user's device -->
 
-		<link
-			rel="icon"
-			type="image/png"
-			sizes="32x32"
-			href="./images/favicon-32x32.png"
-		/>
-		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -21,27 +19,92 @@
 		<link rel="stylesheet" href="src/styles/style.css" />
 
 		<title>Frontend Mentor | NFT preview card component</title>
-
-		<!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-		<style>
-			.attribution {
-				font-size: 11px;
-				text-align: center;
-			}
-			.attribution a {
-				color: hsl(228, 45%, 44%);
-			}
-		</style>
 	</head>
-	<body>
-		Equilibrium #3429 Our Equilibrium collection promotes balance and calm.
-		0.041 ETH 3 days left Creation of Jules Wyvern
+	<body
+		class="font-outfit min-w-screen min-h-screen flex flex-col bg-Blue-950 text-Blue-500 items-center"
+	>
+		<main
+			class="main flex flex-1 items-center justify-center text-lg font-normal w-[23.4375rem] md:text-2xl md:w-[31rem]"
+		>
+			<section
+				class="section-component bg-Blue-900 p-6 rounded-xl flex flex-col md:p-9"
+			>
+				<div class="img-container mb-6 md:mb-8">
+					<img src="src/images/image-equilibrium.jpg" alt="Equilibrium Image" />
+					<div class="filter-overlay"></div>
+					<div class="overlay">
+						<img src="src/images/icon-view.svg" alt="View-logo for overlay" />
+					</div>
+				</div>
 
-		<div class="attribution">
-			Challenge by
-			<a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
-				>Frontend Mentor</a
-			>. Coded by <a href="#">Your Name Here</a>.
-		</div>
+				<div
+					class="text-container border-b-2 border-Blue-800 mb-4 md:border-b-3 md:mb-6"
+					id="container"
+				>
+					<h1 class="text-heading">
+						<a
+							href="#"
+							class="text-2xl font-semibold text-White active:text-Cyan-400 hover:text-Cyan-400 transition duration-200 ease-in-out md:text-3xl"
+							>Equilibrium #3429</a
+						>
+					</h1>
+					<p class="text-content text-Blue-500 my-4 md:my-8">
+						Our Equilibrium collection promotes balance and calm.
+					</p>
+					<div class="euthereum-details flex justify-between mb-4 md:mb-8">
+						<div class="balance-details flex gap-2 items-center">
+							<img
+								src="src/images/icon-ethereum.svg"
+								alt="Ethereum-logo"
+								class="md:h-7"
+							/>
+							<span class="text-Cyan-400 font-semibold">0.041 ETH</span>
+						</div>
+						<div class="time-left flex gap-2 items-center">
+							<img
+								src="src/images/icon-clock.svg"
+								alt="Clock-icon"
+								class="w-5 h-5 md:w-7 md:h-7"
+							/>
+							<span class="text-Blue-500">3 days left</span>
+						</div>
+					</div>
+				</div>
+				<div class="author-details flex gap-4 items-center">
+					<img
+						src="src/images/evil1.webp"
+						alt="Thomas Jasper Cat"
+						class="border-2 border-White rounded-full size-10 md:size-12"
+					/>
+					<p>
+						Creation of Mr.
+						<span
+							class="text-white transition duration-200 ease-in-out active:text-Cyan-400 hover:text-Cyan-400"
+						>
+							Thomas J. Cat</span
+						>
+					</p>
+				</div>
+			</section>
+		</main>
+
+		<footer class="attribution text-xs text-center py-1 md:text-lg">
+			<p>
+				Challenge by
+				<a
+					href="https://www.frontendmentor.io?ref=challenge"
+					target="_blank"
+					class="text-cyan-500 hover:text-cyan-300 active:text-cyan-300"
+					>Frontend Mentor</a
+				>. Coded by
+				<a
+					href="#"
+					class="text-cyan-500 hover:text-cyan-300 active:text-cyan-300"
+					>Deepak Kumar Meena</a
+				>.
+			</p>
+		</footer>
+
+		<script src="src/script/script.js"></script>
 	</body>
 </html>
