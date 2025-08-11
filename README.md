@@ -33,8 +33,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github/NFT-preview-card-component]()
-- Live Site URL: [Frontend-Mentor/NFT-preview-card-component]()
+- Solution URL: [Github/NFT-preview-card-component](https://github.com/Genrex7/nft-preview-card-component)
+- Live Site URL: [Frontend-Mentor/NFT-preview-card-component](https://nft-preview-card-component-sigma-lake.vercel.app/)
 
 ## My process
 
