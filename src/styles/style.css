@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+/* 
+01 LAYOUT
+    - Mobile: 375px
+    - Desktop: 1440px
+
+02 COLORS
+    - Primary
+        -- Blue 500: hsl(215, 51%, 70%)
+        -- Cyan 400: hsl(178, 100%, 50%)
+
+
+    - Neutral
+        -- Blue 950 (main BG):hsl(217, 54%, 11%)
+        -- Blue 900 (card BG): hsl(216, 50%, 16%)
+        -- Blue 800 (line) :hsl(215, 32%, 27%)
+        -- Blue 200: hsl(243, 100%, 93%)
+        -- White: hsl(0, 0%, 100%)
+    
+
+03 TYPOGRAPHY
+
+    - FONTS FAMILY
+      -- Family: [Outfit](https://fonts.google.com/specimen/Outfit)
+      -- Weights: 300, 400, 600
+
+    - Font Size (px):
+      -- paragraph: 18
+
+    - Spacing (px):
+        
+
+*/
+
+@theme {
+	--font-outfit: 'Outfit';
+
+	--color--Blue-500: hsl(215, 51%, 70%);
+	--color-Cyan-400: hsl(178, 100%, 50%);
+	--color-Blue-950: hsl(217, 54%, 11%);
+	--color-Blue-900: hsl(216, 50%, 16%);
+	--color-Blue-800: hsl(215, 32%, 27%);
+	--color-Blue-200: hsl(243, 100%, 93%);
+	--color-White: hsl(0, 0%, 100%);
+
+	--breakpoint-desktop: 90rem;
+}
+
+/* .body-bottom-bg::after {
+	content: '';
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	width: 100vw;
+	height: 100vh;
+	background-size: fill;
+	background: url('/src/images/bg-mobile.png') no-repeat center;
+	pointer-events: none; 
+	z-index: -1;
+}
+@media (min-width: 23.4375em) {
+	.body-bottom-bg::after {
+		height: 53vh;
+		background: url('/src/images/bg-desktop.png') no-repeat center bottom;
+	} 
+}
+*/
